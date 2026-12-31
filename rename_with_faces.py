@@ -16,10 +16,10 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 
 # ===== CONFIGURATION =====
 TARGET_DIR = "."                         # Folder containing images to rename
-KNOWN_DIR = r"C:\Users\Casey\Pictures\known_faces" # Fixed folder containing reference face photos
+KNOWN_DIR = r"C:\Users\<Your Profile>\Pictures\known_faces" # Fixed folder containing reference face photos
 CACHE_FILE = os.path.join(KNOWN_DIR, "faces_cache.pkl")
 DRY_RUN = True                           # Set to False to apply actual renaming
-MODEL = "qwen3.5:0.8b"
+MODEL = "qwen3.5:4b"
 SIMILARITY_THRESHOLD = 0.45              # Face match threshold (0.40 - 0.50 recommended)
 # =========================
 
